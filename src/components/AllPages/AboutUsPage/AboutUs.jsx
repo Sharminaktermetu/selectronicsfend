@@ -1,8 +1,8 @@
 
-import BestReviews from "../Homepage/BestReviews/BestReviews";
-import CommonCourse from "../Homepage/MostPopularCourses/CommonCourse";
 import AboutAndDetails from "./AboutAndDetails";
 import Abouttopbar from "./AboutTopBar";
+
+
 
 const About = () => {
   return (
@@ -11,8 +11,7 @@ const About = () => {
         
         <AboutAndDetails />
         <Abouttopbar />
-       <CommonCourse/>
-        <BestReviews />
+     
       </div>
     </>
   );

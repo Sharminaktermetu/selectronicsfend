@@ -29,7 +29,7 @@ useEffect(() => {
   const onSubmit = (data) => {
     const newData = { ...data };
     axios
-      .put(`${BASE_URL}/category/library/68af1a2bda8917c50135cebc`, newData)
+      .put(`${BASE_URL}/category/library/69668a37f83f599252fe460c`, newData)
       .then(() => {
         reset();
         setCategoryItem("true");
@@ -42,7 +42,7 @@ useEffect(() => {
   // Delete category
   const handleDeleteCours = (id) => {
     const data = {
-      Id: "68af1a2bda8917c50135cebc",
+      Id: "69668a37f83f599252fe460c",
     };
     axios
       .put(`${BASE_URL}/category/librarydelete/${id}`, data)

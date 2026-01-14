@@ -59,7 +59,7 @@ const FAQContainer = () => {
           </h2>
           <p className="text-sm sm:text-base text-gray-500 mt-2">
             All the questions are available here. If you don't find your required question,
-            please email us at <br /> support@muslimschoool.com.
+            please email us at <br /> support@sharminelectronic.com.
           </p>
         </div>
 

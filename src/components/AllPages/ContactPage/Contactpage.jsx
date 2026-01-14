@@ -35,7 +35,7 @@ const ContactNew = () => {
               <FiMail className="text-2xl text-green-600" />
               <div>
                 <div className="font-semibold">Mail Address</div>
-                <div className="text-gray-500 text-sm">support@muslimschoool.com</div>
+                <div className="text-gray-500 text-sm">support@sharminelectronic.com</div>
               </div>
             </div>
             <div className="flex items-center gap-3">

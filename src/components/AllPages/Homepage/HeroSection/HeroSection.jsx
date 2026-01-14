@@ -1,8 +1,10 @@
-import { MdOutlineDoubleArrow } from "react-icons/md";
+
 import engImg from "@/assets/Logo/Bannar/Bannar.jpg";
 import Image from "next/image";
 import { Button } from "@/components/UI/button";
-import Link from "next/link";
+
+import { BsWhatsapp } from "react-icons/bs";
+import { PhoneCall } from "lucide-react";
 
 
 const HeroSection = () => {
@@ -26,32 +28,34 @@ const HeroSection = () => {
             {/* For desktop, show text first */}
             <div className="md:order-1 text-center lg:text-start">
               <p className="text-primary lg:text-xl font-bold  mb-2 text-[16px]">
-                সহজ উপায়ে উন্নত মানের দ্বীনি শিক্ষা।
-              </p>
+               খামারের উন্নতিতে আধুনিক যন্ত্রপাতি
+               </p>
               <h2 className="base1 lg:text-[36px] text-[24px] font-bold lg:font-extrabold leading-tight">
-                দ্বীন শেখার নতুন দুনিয়ায়
+                 আমরাই দিচ্ছি সেরার
                 <br />
-                আপনাকে স্বাগতম
+                গ্যারান্টি !!
               </h2>
               <p className="base2 font-semibold lg:text-[20px] mb-8 text-[16px]">
-                সহজ উপায়ে উন্নত মানের দ্বীনি শিক্ষা নিয়ে
+                আধুনিক পণ্যের নির্ভরযোগ্য ঠিকানা—
                 <br />
-                আমরা আছি আপনার পাশে, শিখুন প্রাণ খুলে।
+                লাভবান হোন আমাদের সাথে।
               </p>
               <div className="flex gap-4 sm:flex-wrap mx-auto justify-center lg:justify-start">
-                <Link href="/trial-class">
+               
                   <Button className="banner-button-1 font-bold">
-                    ফ্রি ক্লাস
-                    <MdOutlineDoubleArrow className="text-xl" />
+                    
+                    <BsWhatsapp className="text-xl" />
+                    01338-251232
                   </Button>
-                </Link>
-                <Link href="/student-registration">
+              
+                
                   <Button className="banner-button-2">
-                   এখনই ভর্তি হোন
+                   
 
-                    <MdOutlineDoubleArrow className="text-xl" />
+                    <PhoneCall className="text-xl" />
+                    01832840145
                   </Button>
-                </Link>
+               
               </div>
             </div>
             {/* For desktop, show image second */}

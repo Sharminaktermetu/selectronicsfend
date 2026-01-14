@@ -29,39 +29,29 @@ export default function ContentCard({
         </div>
 
         {/* Course and Name */}
-        <p className="text-green-700 font-semibold">{course}</p>
+     
         <h3 className="text-xl font-bold text-gray-900">{name}</h3>
 
         {/* Class Type */}
         <div className="flex items-center justify-center gap-2 mt-2">
-          <FaVideo className="text-green-700 text-sm" />
-          <span className="text-sm font-semibold text-gray-600">
-            {classType || 'Online Class'}
-          </span>
+        
+         
         </div>
 
         {/* Details Card */}
         <div className="bg-white border border-gray-100 rounded-xl p-4 mt-4 text-left space-y-3">
           <div className="flex items-center gap-2">
-            <FaCalendarAlt className="text-green-700 text-sm" />
+            <FaCalendarAlt className="text-primary text-sm" />
             <span className="text-sm font-semibold">{joinDate}</span>
           </div>
           <div className="flex items-start gap-2">
-            <FaMapMarkerAlt className="text-green-700 text-sm mt-[2px]" />
+            <FaMapMarkerAlt className="text-primary text-sm mt-[2px]" />
             <span className="text-sm font-semibold">
               {location || 'Dhaka'}
             </span>
           </div>
 
-          {/* Chips */}
-          <div className="flex justify-between items-center gap-2 pt-1">
-            <span className="text-[13px] font-semibold px-3 py-1 rounded-md bg-gray-100">
-            {label || "Ongoing"}
-            </span>
-            <span className="text-[13px] font-semibold text-white px-3 py-1 rounded-md bg-emerald-600">
-              {time}
-            </span>
-          </div>
+         
         </div>
       </div>
     </div>

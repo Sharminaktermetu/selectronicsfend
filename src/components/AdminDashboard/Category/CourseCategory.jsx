@@ -26,7 +26,7 @@ const CourseCategory = ({ featured, texteld, featured__vis, button_form }) => {
     const newData = { ...data };
     axios
       .put(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/category/course/68af1a2bda8917c50135cebc`,
+        `${process.env.NEXT_PUBLIC_API_BASE_URL}/category/course/69668a37f83f599252fe460c`,
         newData
       )
       .then(() => {
@@ -40,7 +40,7 @@ const CourseCategory = ({ featured, texteld, featured__vis, button_form }) => {
 
   const handleDeleteCours = (id) => {
     const data = {
-      Id: "68af1a2bda8917c50135cebc",
+      Id: "69668a37f83f599252fe460c",
     };
     axios
       .put(

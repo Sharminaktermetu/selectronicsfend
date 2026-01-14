@@ -1,9 +1,10 @@
+'use client';
 import useUpload from '@/components/Hooks/useUpload';
 import CommonFileUpload from '@/components/Shared/FileUpload/CommonFileUpload';
 import axios from 'axios';
 import { useState } from 'react';
-import { set, useForm } from 'react-hook-form';
-import { ImageForm } from '../AdminClassRoom/CreateClassRoom';
+import {  useForm } from 'react-hook-form';
+
 
 
 

@@ -53,12 +53,12 @@ useEffect(() => {
         <section className="py-6 max-w-7xl mx-auto">
           {loading ? (
             <div className="text-3xl font-bold mb-4 h-[100vh] flex items-center justify-center gap-2">
-        <span className="text-primary">Muslim </span>
-        <span> School</span>
+        <span className="text-primary">Sharmin </span>
+        <span> Electronic</span>
       </div>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
-              <div className="md:col-span-9">
+              <div className="md:col-span-8">
                 {course && (
                   <CourseDetailsLeft
                     data={course}
@@ -68,7 +68,7 @@ useEffect(() => {
                 )}
                 
               </div>
-              <div className="hidden md:block md:col-span-3 lg:block">
+              <div className="hidden md:block md:col-span-4 lg:block">
               {course && (
                 <CourseDetailsRight
                   data={course}

@@ -2,9 +2,9 @@ import { Hind_Siliguri } from "next/font/google";
 import "./globals.css";
 import dynamic from "next/dynamic";
 import { Toaster } from "sonner";
-import Script from "next/script";
+// import Script from "next/script";
 import { Suspense } from "react";
-import GTMAnalytics from "@/components/GTMAnalytics";
+// import GTMAnalytics from "@/components/GTMAnalytics";
 
 const Providers = dynamic(() => import("@/lib/providers"));
 const hindSiliguri = Hind_Siliguri({
@@ -14,7 +14,7 @@ const hindSiliguri = Hind_Siliguri({
 });
 
 export const metadata = {
-  title: "Muslim School",
+  title: "Sharmin Electronics",
   
   icons: {
     icon: "/favicon.ico", // ✅ no ./public
@@ -28,7 +28,7 @@ export default function RootLayout({ children }) {
     <html lang="en" data-arp="">
       <head>
         {/* Google Tag Manager Script (Head) */}
-        <Script
+        {/* <Script
           id="gtm-script"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
@@ -40,7 +40,7 @@ export default function RootLayout({ children }) {
     })(window,document,'script','dataLayer','${GTM_ID}');
   `,
           }}
-        />
+        /> */}
       </head>
 
       <body
@@ -58,7 +58,7 @@ export default function RootLayout({ children }) {
           }}
         />
         <Suspense>
-          <GTMAnalytics />
+          {/* <GTMAnalytics /> */}
         </Suspense>
         <Providers>{children}</Providers>
         <Toaster />

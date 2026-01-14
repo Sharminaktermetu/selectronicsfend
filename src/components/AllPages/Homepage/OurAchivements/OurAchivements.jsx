@@ -13,12 +13,12 @@ const OurAchivements = async () => {
         আমাদের অর্জন
       </h2>
       <p className="text-center  text-[18px] font-medium base2 mt-2 mb-6 hind">
-        আল্লাহর রহমতে, আমাদের আপ্রান চেষ্টা ও শিক্ষার্থীদের  ভালোবাসায়  আমরা এগিয়ে যাচ্ছি
+        বিশ্বাস,আস্থা ও ভালোবাসায়  আমরা এগিয়ে যাচ্ছি
       </p>
 
       <div className="flex justify-center">
-        <div className="grid grid-cols-2 lg:grid-cols-7 gap-6 max-w-6xl w-full">
-          {data?.data?.reverse().slice(0, 7).map((item, i) => (
+        <div className="grid grid-cols-2 lg:grid-cols-5 gap-6 max-w-6xl w-full">
+          {data?.data?.reverse().slice(0, 5).map((item, i) => (
             <div
               key={item._id}
               className="group bg-white/80 rounded-2xl shadow-xl px-6 py-8 flex flex-col items-center border border-white/60 ring-1 ring-white/50 backdrop-blur-md transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:bg-white/90"

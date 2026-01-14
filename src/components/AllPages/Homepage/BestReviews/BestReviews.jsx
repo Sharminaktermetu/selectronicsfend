@@ -94,13 +94,7 @@ const staticReviews = await getStaticReviews();
                   {t?.review}
                 </p>
                 <div className="flex items-center gap-4 mt-4">
-                  <Image
-                    src={t?.reviewPersonImg || "https://via.placeholder.com/150"}
-                    alt={t?.personName}
-                    className="w-12 h-12 rounded-full border-2 border-white shadow-md"
-                    width={40}
-                    height={40}
-                  />
+                 
                   <div>
                     <div className="font-bold text-white">{t.personName}</div>
                     <div className="text-white/70 text-sm">

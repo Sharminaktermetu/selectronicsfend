@@ -59,7 +59,7 @@ const FAQ = () => {
         <p className="base1 lg:text-lg text-center  text-[18px] font-medium base2 mt-2 mb-6">
           সম্ভব্য সমস্ত প্রশ্ন এখানে দেওয়া আছে। যদি আপনি আপনার প্রয়োজনীয়
           প্রশ্ন খুঁজে না পান, দয়া করে আমাদের একটি ইমেইল করুন
-          support@muslimschoool.com এই ইমেলে । আমরা যত তাড়াতাড়ি সম্ভব আপনার
+          support@sharminelectronic.com এই ইমেলে । আমরা যত তাড়াতাড়ি সম্ভব আপনার
           সাথে যোগাযোগ করবো।
         </p>
       </div>
@@ -120,7 +120,7 @@ const FAQ = () => {
 
       <div className="flex justify-center mt-8">
         <Link href="/frequently-asked-questions" className="inline-block">
-          <button className="mt-3 bg-[#10B981] hover:bg-[#059669] rounded-full px-6 py-4 text-[16px] font-semibold text-white flex items-center gap-2 mx-auto">
+          <button className="mt-3 bg-primary rounded-full px-6 py-4 text-[16px] font-semibold text-white flex items-center gap-2 mx-auto">
             <span>আরও দেখুন</span>
             <MdArrowRight className="text-lg" />
           </button>

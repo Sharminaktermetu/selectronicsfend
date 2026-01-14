@@ -38,7 +38,7 @@ export default function Checkout({ params }) {
     return (
       <div className="flex items-center justify-center min-h-screen">
       <div className="text-3xl font-bold mb-4">
-        <span className="text-primary">Muslim </span>
+        <span className="text-primary">Sharmin</span>
         <span>School</span>
       </div>
      

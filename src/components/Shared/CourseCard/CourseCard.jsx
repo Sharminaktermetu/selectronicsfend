@@ -5,16 +5,12 @@ import axios from "axios";
 
 
 
-import enrolled from "@/assets/cardIcon/Icon/Enrolled.svg";
-
-import classNote from "@/assets/cardIcon/Icon/Class Note.svg";
-import lectures from "@/assets/lectureicon/video-lecture (1).svg"
-import duration from "@/assets/cardIcon/Icon/clock.svg";
 
 import { MdFavoriteBorder } from "react-icons/md";
 import Image from "next/image";
 import { Button } from "@/components/UI/button";
 import StarRating from "@/utils/StarRating";
+import { Settings, Settings2 } from "lucide-react";
 
 export default function CourseCard({ course, dashboard }) {
   const [loved, setLoved] = useState(false);
@@ -45,7 +41,7 @@ export default function CourseCard({ course, dashboard }) {
 
   return (
   
-      <div className="max-w-[340px] rounded-2xl bg-white/50 shadow-xl backdrop-blur-xl border border-white/70 p-3 my-5"
+      <div className="max-w-[340px] rounded-2xl bg-white/50 shadow-xl backdrop-blur-xl border border-white/70 p-3 "
           style={{
             background: "linear-gradient(135deg, rgb(224 239 231) 0%, rgb(255 255 255) 80%)",
           }}
@@ -107,7 +103,7 @@ export default function CourseCard({ course, dashboard }) {
           </div>
 
           {/* Features */}
-          <div className="flex justify-between gap-2 mb-2">
+          {/* <div className="flex justify-between gap-2 mb-2">
             <div className="flex items-center bg-gray-100 gap-1 px-3 py-1 rounded-md text-[16px] text-gray-700 font-medium">
               <Image src={enrolled} className="w-4 h-4" alt="Enrolled Icon" width={6} height={6}/>
               Enrolled: {course?.totalEnroll || 0}
@@ -116,8 +112,8 @@ export default function CourseCard({ course, dashboard }) {
               <Image src={classNote} className="w-4 h-4" alt="Class Note Icon" width={6} height={6}/>
               Class Notes: {course?.classNote || 0}
             </div>
-          </div>
-
+          </div> */}
+{/* 
           <div className="flex justify-between gap-2 mb-2">
             <div className="flex items-center bg-gray-100 gap-1 px-3 py-1 rounded-md text-[16px] text-gray-700 font-medium">
               <Image src={lectures} className="w-4 h-4" alt="Lectures Icon" width={6} height={6}/>
@@ -127,16 +123,16 @@ export default function CourseCard({ course, dashboard }) {
               <Image src={duration} className="w-4 h-4" alt="Duration Icon" width={6} height={6}/>
               Duration: {course?.courseDuration || 0}
             </div>
-          </div>
+          </div> */}
 
           
           {/* Provider and Price */}
             <div className="flex justify-between mt-4">
               <div className="flex flex-col items-start ">
                 <div className="flex items-center text-gray-700 gap-2">
-                  <FaUniversity className="text-gray-500" />
+                  <Settings2 className="text-gray-500" />
                   <span className="font-medium">
-                    {course?.provider || "Muslim School"}
+                    {course?.provider || "Sharmin Electronics"}
                   </span>
                 </div>
               </div>
@@ -158,7 +154,7 @@ export default function CourseCard({ course, dashboard }) {
              }}
              className="banner-button-1 w-full mt-3"
            >
-             ভর্তি হোন
+            বিস্তারিত দেখুন
            </Button>
          )}
         </div>

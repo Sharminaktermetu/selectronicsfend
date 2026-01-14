@@ -28,7 +28,7 @@ const FAQCategory = ({ featured, texteld, featured__vis, button_form }) => {
   const onSubmit = (data) => {
     const newData = { ...data };
     axios
-      .put(`${BASE_URL}/category/FAQ/68af1a2bda8917c50135cebc`, newData)
+      .put(`${BASE_URL}/category/FAQ/69668a37f83f599252fe460c`, newData)
       .then(() => {
         reset();
         setCategoryItem("true");
@@ -41,7 +41,7 @@ const FAQCategory = ({ featured, texteld, featured__vis, button_form }) => {
   // Delete FAQ category
   const handleDeleteCours = (id) => {
     const data = {
-      Id: "68af1a2bda8917c50135cebc",
+      Id: "69668a37f83f599252fe460c",
     };
     axios
       .put(`${BASE_URL}/category/FAQDelete/${id}`, data)

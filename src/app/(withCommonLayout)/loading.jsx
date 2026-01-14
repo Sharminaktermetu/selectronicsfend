@@ -11,7 +11,7 @@ const loading = () => {
   return (
     <div style={{ ...center }}>
       <div className="text-3xl font-bold mb-4">
-        <span className="text-primary">Muslim </span>
+        <span className="text-primary">Sharmin</span>
         <span>School</span>
       </div>
      

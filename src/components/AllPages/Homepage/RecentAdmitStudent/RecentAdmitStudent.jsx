@@ -22,10 +22,10 @@ const RecentAdmitStudent = async () => {
   return (
     <div className="py-8 px-4">
       <h2 className="text-center  text-[26px] md:text-[30px] font-bold base1">
-        সম্প্রতি যে সমস্ত শিক্ষার্থী <br className="lg:hidden block"/> ভর্তি হয়েছে
+        সম্প্রতি যারা  <br className="lg:hidden block"/> প্রোডাক্ট কিনেছেন
       </h2>
       <p className="text-center hind text-[18px] font-medium base2 pb-6">
-        যারা আমাদের মানসম্মত শিক্ষায় আস্থা রেখে ইসলাম শিক্ষার যাত্রা শুরু করেছেন
+        যারা আমাদের মানসম্মত পন্যে আস্থা রেখে উদ্যোক্তা জীবনের যাত্রা শুরু করেছেন
       </p>
       <Marquee direction="right" gradient={false} speed={70}>
         {studentData.map((dt, i) => (

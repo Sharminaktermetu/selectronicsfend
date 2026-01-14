@@ -31,7 +31,7 @@ import { redirect, useRouter } from "next/navigation";
 import { useDispatch } from "react-redux";
 import { logout } from "@/redux/features/slice/authSlice";
 
-import logo from "@/assets/Logo/Logo WH.png";
+import logo from "@/assets/Logo/Home electronic device logo (6).png";
 import Image from "next/image";
 
 // adjust path as needed
@@ -60,22 +60,8 @@ const baseData = {
         { title: "Draft Course", url: "/dashboard/admin/course/draft-course" },
       ],
     },
-    {
-      title: "Class Room",
-      url: "/dashboard/admin/class-room",
-      icon: Book,
-      roles: ["admin"],
-      items: [
-        { title: "Create New", url: "/dashboard/admin/class-room/create-new"},
-        { title: "Edit", url: "/dashboard/admin/class-room/edit" },
-      ],
-    },
-    {
-      title: "Analytics",
-      url: "/dashboard/admin/analytics",
-      icon: BarChart,
-      roles: ["admin"],
-    },
+  
+  
 
     {
       title: "Student Admition",
@@ -84,8 +70,7 @@ const baseData = {
       roles: ["admin"],
       items: [
         { title: "Student Create", url: "/dashboard/admin/student-create" },
-        { title: "Student Registration", url: "/dashboard/admin/registration-student" },
-        { title: "Trail class Registration", url: "/dashboard/admin/trail-class" },
+       
         { title: "Current  Registration", url: "/dashboard/admin/current-student" },
         { title: "Current Student Delete", url: "/dashboard/admin/current-student-delete" },
       ],
@@ -97,36 +82,14 @@ const baseData = {
       icon: MdPayment,
       roles: ["admin"],
       items: [
-        { title: "Student Payment", url: "/dashboard/admin/student-payment" },
-        { title: "Teacher Payment", url: "/dashboard/admin/teacher-payment" },
+        
         { title: "All Payment ", url: "/dashboard/admin/all-payment" },
-        { title: "Student Monthly pay", url: "/dashboard/admin/student-monthly-pay" },
+      
       ],
     },
-    {
-      title: "Management",
-      url: "#",
-      icon: SearchCode,
-      roles: ["admin"],
-      items: [
-        { title: "Content", url: "/dashboard/admin/content" },
-        { title: "Admin Setting", url: "/dashboard/admin/admin-settings" },
-        { title: "Users Management", url: "/dashboard/admin/all-users" },
-        { title: "Student Management ", url: "/dashboard/admin/student-management" },
+  
 
-        { title: "Teacher Management", url: "/dashboard/admin/teacher-management" },
-   
-        { title: "Add Teacher", url: "/dashboard/admin/add-teacher" },
-      ],
-    },
 
-    {
-      title: "Library",
-      url: "/dashboard/admin/library",
-      icon: Library,
-      roles: ["admin"],
-      items: [{ title: "Add book", url: "/dashboard/admin/library/add-book" }],
-    },
     {
       title: "All Reviews",
       url: "/dashboard/admin/add-review",
@@ -188,12 +151,7 @@ const baseData = {
       icon: BiComment,
       roles: ["teacher", "student"],
     },
-  {
-      title: "Leader Board",
-      url: "/dashboard/leader-board",
-      icon: MdLeaderboard,
-      roles: ["admin",  "student"],
-    },
+
 
   ],
 };
@@ -219,8 +177,8 @@ const dispatch = useDispatch();
   return (
   <div className="bg-red-400">
       <Sidebar collapsible="icon">
-      <SidebarHeader className="flex items-center  max-w-full">
-        <Link href="/" className="text-2xl font-bold"><Image src={logo} width={150} height={100} alt="logo" /></Link>
+      <SidebarHeader className="flex ">
+        <Link href="/" className="text-2xl font-bold"><Image src={logo} width={80} height={100} alt="logo" /></Link>
       </SidebarHeader>
       <SidebarContent>
         <NavMain items={filteredNav}/>

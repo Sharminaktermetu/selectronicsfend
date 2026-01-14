@@ -1,4 +1,4 @@
-'use client'
+"use client";
 
 import { Button } from "@/components/UI/button";
 import Image from "next/image";
@@ -11,7 +11,7 @@ import {
   FaTiktok,
   FaYoutube,
 } from "react-icons/fa";
-import logo from "@/assets/Logo/Logo WH.png";
+import logo from "@/assets/Logo/Home electronic device logo (7).png";
 import ssl from "@/assets/SSLCommerz-Pay-With-logo-All.png";
 
 const Footer = () => {
@@ -24,10 +24,14 @@ const Footer = () => {
   if (!mounted) return null; // ✅ Hide until client render
 
   return (
-    <footer className="relative text-white overflow-hidden bg-gradient-to-br from-[#2eca7f] via-[#14532d] to-[#001c12] pt-16 pb-8">
+    <footer className="relative text-white overflow-hidden bg-gradient-to-br  from-[#ed1c24] to-[#e28800] pt-16 pb-8">
       {/* Wave Background Animation */}
       <div className="absolute inset-0 z-0 bottom-0 pointer-events-none">
-        <svg className="w-full h-full" preserveAspectRatio="none" viewBox="0 0 2600 600">
+        <svg
+          className="w-full h-full"
+          preserveAspectRatio="none"
+          viewBox="0 0 2600 600"
+        >
           <defs>
             <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
               <stop offset="0%" stopColor="#065f46" />
@@ -53,20 +57,19 @@ const Footer = () => {
             <div className="flex items-center mb-6">
               <Image
                 src={logo}
-                alt="Muslim School Logo"
+                alt="Sharmin Electronics Logo"
                 width={100}
                 height={100}
-                style={{ width: "180px", height: "80px" }}
+                style={{ width: 120 }}
               />
             </div>
             <p className="text-white text-base leading-relaxed hind">
-              দ্বীনের আলোয় জীবন আলোকিত হোক—স্বাগতম ইসলামের নতুন দুনিয়ায়! <br />
-              আমাদের লক্ষ্য ইসলামের জ্ঞান পৌঁছে দেওয়া পৃথিবীর প্রতিটি কোণে। এখানে
-              আপনি শুধু শিক্ষকই নন, পাবেন আন্তরিক অভিভাবক, যারা সর্বদা আপনার পাশে
-              থেকে আপনার যত্ন নেবেন। <br />
-              আমরা বিশ্বাস করি, দ্বীন শেখা কঠিন নয়—দরকার শুধু সঠিক দিকনির্দেশনা আর
-              মানসম্মত শিক্ষা। দিনকে দ্বীনময় করতে আমরা আছি আপনার পাশে। আপনি পারবেন—
-              পথ সহজ করে দেবেন স্বয়ং মহান আল্লাহ।
+              খামারের দৈনন্দিন সমস্যার সহজ ও আধুনিক সমাধান এখানেই। কৃষক ও খামার
+              উদ্যোক্তাদের বাস্তব চাহিদা বুঝেই আমাদের সেবা। বিশ্বস্ত যন্ত্রপাতি,
+              সঠিক দিকনির্দেশনা ও সহায়তা একসাথে। আপনার খামারের অগ্রযাত্রায় আমরা
+              আছি পাশে। <br />
+              পণ্য নয়—পাশে থাকার দায়িত্ব নিয়েই আমরা কাজ করি। সঠিক সিদ্ধান্তই
+              আপনার খামারকে করবে লাভজনক।
             </p>
           </div>
         </div>
@@ -75,38 +78,74 @@ const Footer = () => {
         <div className="lg:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-4">
           {/* About */}
           <div className="bg-white/20 border border-white/30 rounded-lg p-6 hind">
-            <h3 className="text-white text-lg font-semibold mb-4">আমাদের সম্পর্কে</h3>
+            <h3 className="text-white text-lg font-semibold mb-4">
+              আমাদের সম্পর্কে
+            </h3>
             <ul className="space-y-2 text-white">
-              <li><Link href="/about">আমাদের সম্পর্কে</Link></li>
-              <li><Link href="/refund-policy">মূল্যফেরতনীতি</Link></li>
-              <li><Link href="/terms-conditions">ব্যবহারকারীর শর্তাবলী</Link></li>
-              <li><Link href="/privacy-policy">গোপনীয়তা নীতি</Link></li>
+              <li>
+                <Link href="/about">আমাদের সম্পর্কে</Link>
+              </li>
+              <li>
+                <Link href="/refund-policy">মূল্যফেরতনীতি</Link>
+              </li>
+              <li>
+                <Link href="/terms-conditions">ব্যবহারকারীর শর্তাবলী</Link>
+              </li>
+              <li>
+                <Link href="/privacy-policy">গোপনীয়তা নীতি</Link>
+              </li>
             </ul>
           </div>
 
           {/* Contact + Socials (desktop) */}
           <div className="bg-white/20 border border-white/30 rounded-lg p-6 row-span-2 lg:block hidden">
-            <h3 className="text-white text-lg font-semibold mb-4">আমাদের সাথে কথা বলুন</h3>
+            <h3 className="text-white text-lg font-semibold mb-4">
+              আমাদের সাথে কথা বলুন
+            </h3>
             <ul className="space-y-2 text-white">
-              <li><Link href="/frequently-asked-questions">প্রশ্নোত্তর</Link></li>
-              <li><Link href="/contact">যোগাযোগ করুন</Link></li>
-              <li><Link href="/student-registration">দ্বীন শিখা শুরু করুন</Link></li>
+              <li>
+                <Link href="/frequently-asked-questions">প্রশ্নোত্তর</Link>
+              </li>
+              <li>
+                <Link href="/contact">যোগাযোগ করুন</Link>
+              </li>
+             
             </ul>
 
             <div className="flex items-center mt-8">
-              <a href="https://www.facebook.com/muslimschoool" target="_blank" rel="noopener noreferrer">
+              <a
+                href="https://www.facebook.com/muslimschoool"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <FaFacebookF className="w-6 h-6 hover:text-blue-500" />
               </a>
-              <a href="https://www.instagram.com/muslimschoool" target="_blank" rel="noopener noreferrer">
+              <a
+                href="https://www.instagram.com/muslimschoool"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <FaInstagram className="w-6 h-6 mx-2 hover:text-pink-500" />
               </a>
-              <a href="https://youtube.com/muslimschoool" target="_blank" rel="noopener noreferrer">
+              <a
+                href="https://youtube.com/muslimschoool"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <FaYoutube className="w-6 h-6 mx-2 hover:text-red-500" />
               </a>
-              <a href="https://www.tiktok.com/company/muslimschoool" target="_blank" rel="noopener noreferrer">
+              <a
+                href="https://www.tiktok.com/company/muslimschoool"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <FaTiktok className="w-6 h-6 mx-2 hover:text-gray-300" />
               </a>
-              <a href="https://www.linkedin.com/company/muslimschoool" target="_blank" rel="noopener noreferrer">
+              <a
+                href="https://www.linkedin.com/company/muslimschoool"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <FaLinkedinIn className="w-6 h-6 mx-2 hover:text-blue-600" />
               </a>
             </div>
@@ -131,38 +170,69 @@ const Footer = () => {
 
           {/* Features */}
           <div className="bg-white/20 border border-white/30 rounded-lg p-6 hind">
-            <h3 className="text-white text-lg font-semibold mb-4">আমাদের বিশেষত্ব</h3>
+            <h3 className="text-white text-lg font-semibold mb-4">
+              আমাদের বিশেষত্ব
+            </h3>
             <ul className="flex flex-col gap-2 text-white">
-              <li><Link href="/courses">কোর্স সমূহ</Link></li>
-              <li><Link href="/live-batch">লাইভ ব্যাচ</Link></li>
-              <li><Link href="/pricing">প্রাইসিং</Link></li>
-              <li><Link href="/review">স্টুডেন্ট রিভিউ</Link></li>
+              <li>
+                <Link href="/courses">প্রোডাক্ট সমূহ</Link>
+              </li>
+           
+              <li>
+                <Link href="/review">কাস্টমারস রিভিউ</Link>
+              </li>
             </ul>
           </div>
 
           {/* Contact + Socials (mobile) */}
           <div className="bg-white/20 border border-white/30 rounded-lg p-6 row-span-2 block lg:hidden">
-            <h3 className="text-white text-lg font-semibold mb-4">আমাদের সাথে কথা বলুন</h3>
+            <h3 className="text-white text-lg font-semibold mb-4">
+              আমাদের সাথে কথা বলুন
+            </h3>
             <ul className="space-y-2 text-white">
-              <li><Link href="/frequently-asked-questions">প্রশ্নোত্তর</Link></li>
-              <li><Link href="/contact">যোগাযোগ করুন</Link></li>
-              <li><Link href="/student-registration">দ্বীন শিখা শুরু করুন</Link></li>
+              <li>
+                <Link href="/frequently-asked-questions">প্রশ্নোত্তর</Link>
+              </li>
+              <li>
+                <Link href="/contact">যোগাযোগ করুন</Link>
+              </li>
+             
             </ul>
 
             <div className="flex items-center mt-8">
-              <a href="https://www.facebook.com/muslimschoool" target="_blank" rel="noopener noreferrer">
+              <a
+                href="https://www.facebook.com/muslimschoool"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <FaFacebookF className="w-6 h-6 hover:text-blue-500" />
               </a>
-              <a href="https://www.instagram.com/muslimschoool" target="_blank" rel="noopener noreferrer">
+              <a
+                href="https://www.instagram.com/muslimschoool"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <FaInstagram className="w-6 h-6 mx-2 hover:text-pink-500" />
               </a>
-              <a href="https://youtube.com/muslimschoool" target="_blank" rel="noopener noreferrer">
+              <a
+                href="https://youtube.com/muslimschoool"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <FaYoutube className="w-6 h-6 mx-2 hover:text-red-500" />
               </a>
-              <a href="https://www.tiktok.com/@muslimschoool" target="_blank" rel="noopener noreferrer">
-                <FaTiktok className="w-6 h-6 mx-2 hover:text-gray-300" />
+              <a
+                href="https://www.tiktok.com/@muslimschoool"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <FaTiktok className="w-6 h-6 mx-2 hover:text-orange-500" />
               </a>
-              <a href="https://www.linkedin.com/muslimschoool" target="_blank" rel="noopener noreferrer">
+              <a
+                href="https://www.linkedin.com/muslimschoool"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <FaLinkedinIn className="w-6 h-6 mx-2 hover:text-blue-600" />
               </a>
             </div>
@@ -177,7 +247,7 @@ const Footer = () => {
                 />
                 <Button
                   type="submit"
-                  className="bg-green-600 hover:bg-green-700 px-4 py-2 rounded-lg font-semibold transition"
+                  className="bg-[#7ed957] px-4 py-2 rounded-lg font-semibold transition"
                 >
                   Subscribe
                 </Button>
@@ -194,7 +264,7 @@ const Footer = () => {
 
       {/* Copyright */}
       <div className="mt-5 text-center text-white text-sm opacity-80">
-        © 2025 Muslim School. All Rights Reserved.
+        © 2025 Sharmin Electronics. All Rights Reserved.
       </div>
 
       {/* Wave Animation Style */}

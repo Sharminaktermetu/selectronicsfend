@@ -185,7 +185,7 @@ const CourseDetailsLeft = ({ data }) => {
         <div className="lg:hidden block">
           <CourseDetailsRight data={data} />
         </div>
-        <LearnCourseTab course={data} />
+        
       </div>
     </div>
   );

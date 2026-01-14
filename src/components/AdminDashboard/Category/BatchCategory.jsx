@@ -28,7 +28,7 @@ useEffect(() => {
     const newdata = { ...data };
     axios
       .put(
-        `${BASE_URL}/category/batch/68af1a2bda8917c50135cebc`,
+        `${BASE_URL}/category/batch/69668a37f83f599252fe460c`,
         newdata,
         {
           headers: { "Content-Type": "application/json" },
@@ -45,7 +45,7 @@ useEffect(() => {
 
   const handleDeletebatch = (id) => {
     const data = {
-      Id: "68af1a2bda8917c50135cebc",
+      Id: "69668a37f83f599252fe460c",
     };
     axios
       .put(`${BASE_URL}/category/batchdelete/${id}`, data)
